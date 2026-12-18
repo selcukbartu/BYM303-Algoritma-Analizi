@@ -1,0 +1,32 @@
+{
+  "os": "Windows 10 (10.0.19045)",
+  "processor": "Intel64 Family 6 Model 58 Stepping 9, GenuineIntel",
+  "cpu_cores_physical": 4,
+  "cpu_cores_logical": 8,
+  "ram_total_gb": 11.94,
+  "gpu_used": false,
+  "gpu_note": "Tum deneyler adil karsilastirma icin yalnizca CPU uzerinde yurutulmustur.",
+  "python_version": "3.15.3",
+  "sklearn_version": "1.10.0",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.2",
+  "cpu_tdp_watts_assumed": 55.0,
+  "dataset": {
+    "name": "adult",
+    "openml_id": 1590,
+    "target_attribute": "class",
+    "raw_samples": 48842,
+    "samples_used": 20000,
+    "raw_features": 14,
+    "encoded_features": 105,
+    "n_classes": 2,
+    "class_labels": [
+      "<=50K",
+      ">50K"
+    ],
+    "class_distribution": {
+      "<=50K": 15214,
+      ">50K": 4786
+    }
+  }
+}

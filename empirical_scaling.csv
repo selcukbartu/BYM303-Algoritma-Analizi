@@ -1,0 +1,6 @@
+Model,Theoretical,alpha_fit_time,R2_fit_time,alpha_pred_time,R2_pred_time,alpha_fit_energy
+DT,O(n·d·log n),1.065,0.981,0.052,0.938,1.527
+KNN,Fit O(1) / Pred O(n·d),0.317,0.904,0.801,0.969,0.2
+LogReg,O(n·d),0.475,0.857,0.018,0.489,1.579
+RF,O(T·n·d·log n),0.354,0.916,0.141,0.998,0.352
+SVM,O(n²·d) – O(n³),2.061,0.998,0.926,1.0,2.018
